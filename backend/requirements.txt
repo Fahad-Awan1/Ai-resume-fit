@@ -1,0 +1,9 @@
+Flask
+Flask-Cors
+PyMuPDF
+python-docx
+sentence-transformers
+keybert
+scikit-learn
+groq
+python-dotenv
